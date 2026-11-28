@@ -5,7 +5,7 @@ import MainNav from "../Component/MainNav";
 import { toast, Toaster } from "react-hot-toast";
 import "../Style/support.css";
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 
 const fadeIn = {
   initial: { opacity: 0 },

@@ -4,8 +4,8 @@ import React, { useEffect, useState, useRef } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { toast } from 'react-hot-toast'; // لاستخدام الـ Toaster الموجود في App.jsx
 
-const BACKEND_URL = "http://localhost:4000/user";
-// const BACKEND_URL = "http://localhost:4000/user";
+const BACKEND_URL = "https://backend.icfls.com/user";
+// const BACKEND_URL = "https://backend.icfls.com/user";
 
 export default function ActivateAccount() {
   const { token } = useParams();

@@ -16,7 +16,7 @@ const CODE_TYPE_OPTIONS = [
 // نقطة التوقف للتصميم (breakpoint)
 const MOBILE_BREAKPOINT = 768;
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 
 const CodeCheckerPage = ({ onGoBack, onCodeCheckSuccess }) => {
     const [accessCode, setAccessCode] = useState('');

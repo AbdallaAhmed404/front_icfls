@@ -22,8 +22,8 @@ import {
 // -----------------------------------------------------------
 // 1. الثوابت
 // -----------------------------------------------------------
-const BASE_URL = 'http://localhost:4000/';
-const BACKEND_URL = "http://localhost:4000";
+const BASE_URL = 'https://backend.icfls.com/';
+const BACKEND_URL = "https://backend.icfls.com";
 
 // -----------------------------------------------------------
 // 2. Resource Card Component (نفس اللوجيك وفتح التبويب الجديد)

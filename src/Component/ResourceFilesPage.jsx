@@ -11,7 +11,7 @@ import Footer from "./Footer";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload, faVolumeUp, faPlayCircle } from '@fortawesome/free-solid-svg-icons';
 
-const BASE_URL = 'http://localhost:4000';
+const BASE_URL = 'https://backend.icfls.com';
 
 // -----------------------------------------------------------
 // مكونات الأزرار (نفس اللوجيك وروابط التحميل)

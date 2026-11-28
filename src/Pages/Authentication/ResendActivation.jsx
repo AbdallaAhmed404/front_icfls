@@ -6,7 +6,7 @@ import { useState } from "react";
 import { toast, Toaster } from "react-hot-toast";
 import "../../Style/btn.css";
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 
 export default function ResendActivation() {
   const [email, setEmail] = useState("");

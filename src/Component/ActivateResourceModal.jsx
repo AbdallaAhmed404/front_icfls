@@ -4,7 +4,7 @@ import axios from 'axios';
 import { toast } from 'react-hot-toast';
 import { motion } from 'framer-motion';
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 
 const CODE_TYPE_OPTIONS = [
     { value: '16', label: '16-char code' },

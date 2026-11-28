@@ -6,7 +6,7 @@ import MainNav from "../../Component/MainNav";
 import { useState } from "react";
 import { toast, Toaster } from "react-hot-toast";
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 
 export default function Login() {
   const navigate = useNavigate();

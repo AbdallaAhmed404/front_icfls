@@ -8,7 +8,7 @@ import ActivateResourceModal from "./ActivateResourceModal";
 import { motion } from "framer-motion";
 import "../Style/btn.css";
 
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://backend.icfls.com";
 const DEFAULT_EXPIRY_DAYS = 302;
 
 // ResourceCard Component (بنفس اللوجيك وحساب الأيام والمسارات)

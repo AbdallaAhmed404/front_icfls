@@ -31,8 +31,8 @@ const options = {
     wasmUrl: window.location.origin + '/wasm/',
 };
 
-const SERVER_URL = "http://localhost:4000/";
-// const SERVER_URL = "http://localhost:4000/";
+const SERVER_URL = "https://backend.icfls.com/";
+// const SERVER_URL = "https://backend.icfls.com/";
 
 // --- Dummy Data & Helper Components ---
 

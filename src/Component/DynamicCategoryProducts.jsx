@@ -12,7 +12,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBookOpen, faCircleQuestion, faBars, faChalkboardTeacher } from '@fortawesome/free-solid-svg-icons';
 
 // رابط الباك إند (تأكد من مطابقته لمشروعك)
-const BACKEND_URL = "http://localhost:4000"; 
+const BACKEND_URL = "https://backend.icfls.com"; 
 const SIDEBAR_WIDTH = '70px';
 const SLIDE_OUT_WIDTH = '280px';
 const DEFAULT_EXPIRY_DAYS = 302;
