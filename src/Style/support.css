@@ -1,0 +1,114 @@
+/* تنسيق حاوية الحقل المطلوبة (النجمة الحمراء) */
+.required-field-container {
+  position: relative;
+}
+
+.required-star {
+  color: #dc2626;
+  position: absolute;
+  top: 34px;
+  right: 12px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+/* تنسيق حقل الملف المخصص (في حال احتجته لاحقاً) */
+.file-input-hidden {
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.file-input-container {
+  display: flex;
+  align-items: center;
+  border: 1.5px dashed rgba(31, 21, 71, 0.25);
+  background-color: #faf9fd;
+  padding: 10px 14px;
+  border-radius: 10px;
+  gap: 12px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.file-input-container:hover {
+  border-color: rgba(31, 21, 71, 0.45);
+  background-color: #ffffff;
+}
+
+.file-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  cursor: pointer;
+  background-color: rgba(31, 21, 71, 0.08);
+  border: 1px solid rgba(31, 21, 71, 0.2);
+  border-radius: 8px;
+  color: #1f1547;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.file-label:hover {
+  background-color: #1f1547;
+  color: #ffffff;
+}
+
+.file-name {
+  color: #6e6787;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* تنسيق حقول الإدخال */
+.contact-card .form-control {
+  background-color: #faf9fd !important;
+  border: 1.5px solid rgba(31, 21, 71, 0.16) !important;
+  border-radius: 10px !important;
+  color: #1f1547 !important;
+  padding: 10px 14px !important;
+  font-size: 0.96rem !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease !important;
+}
+
+.contact-card .form-control:focus {
+  background-color: #ffffff !important;
+  border-color: #1f1547 !important;
+  box-shadow: 0 0 0 3px rgba(31, 21, 71, 0.09) !important;
+  outline: none !important;
+}
+
+/* تنسيق تسميات الحقول (Labels) */
+.contact-card .form-group label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #1f1547;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* زر الإرسال */
+.contact-card .submit-button {
+  min-width: 130px;
+  padding: 11px 28px;
+  border-radius: 10px;
+  border: none;
+  background-color: #1f1547;
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(31, 21, 71, 0.18);
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-card .submit-button:hover:not(:disabled) {
+  background-color: #32236e;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(31, 21, 71, 0.24);
+}
